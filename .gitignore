@@ -1,0 +1,26 @@
+node_modules/
+dist/
+/release/
+.vite/
+__pycache__/
+*.log
+*.zip
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.pfx
+.DS_Store
+Thumbs.db
+
+# Локальные музыкальные материалы. В репозитории остаются MP3 и MIDI.
+/Музыка/
+/music/*
+!/music/README.md
+!/music/exports/
+/music/exports/*
+!/music/exports/*.mp3
+!/music/midi/
+/music/midi/*
+!/music/midi/*.mid
